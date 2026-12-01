@@ -8,4 +8,5 @@ flowchart LR
     A[Multi-Sensor Telemetry<br/>RPM • Temp • Vibration • Pressure] --> B[StandardScaler<br/>Feature Normalization]
     B --> C[Isolation Forest<br/>Unsupervised Outlier Detection]
     C --> D[Diagnostic Report<br/>anomaly_detection_report.png]
+
 <img width="1950" height="1200" alt="image" src="https://github.com/user-attachments/assets/d486a56e-cdf6-47b2-825b-e05490352a4f" />
