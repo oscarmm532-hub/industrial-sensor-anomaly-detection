@@ -9,4 +9,5 @@ flowchart LR
     B --> C[Isolation Forest<br/>Unsupervised Outlier Detection]
     C --> D[Diagnostic Report<br/>anomaly_detection_report.png]
 
-<img width="1950" height="1200" alt="image" src="https://github.com/user-attachments/assets/d486a56e-cdf6-47b2-825b-e05490352a4f" />
+<img width="1950" height="1200" alt="image" src="https://github.com/user-attachments/assets/dd9b7582-8661-4c15-9708-73cb4a2c6b2b" />
+
